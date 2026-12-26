@@ -1,0 +1,1554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="https://pharmalab.example.org/ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Tare">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Tare</rdfs:label>
+    <rdfs:comment xml:lang="en">Zeroing a balance display with an empty container on the pan.</rdfs:comment>
+    <definition xml:lang="en">Zeroing a balance display with an empty container on the pan.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_SuspensionSequence">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Wetting before trituration or adding suspending agent before levigation</rdfs:label>
+    <warningText xml:lang="en">Triturate dry powders, wet with glycerin, then add tragacanth.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_WeighingTarget">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Weighing target mass</rdfs:label>
+    <rdfs:comment xml:lang="en">Educational target in this project.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.5</numericValue>
+    <unit xml:lang="en">g</unit>
+    <description xml:lang="en">Educational target in this project.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Station_qc">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Workstation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Quality Control Station</rdfs:label>
+    <rdfs:comment xml:lang="en">Solid-dosage quality-control testing station.</rdfs:comment>
+    <sourceId xml:lang="en">WS-04</sourceId>
+    <description xml:lang="en">Solid-dosage quality-control testing station.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_cream_05">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">5. Homogenize and cool under continuous stirring until smooth cream forms</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</stepOrder>
+    <instruction xml:lang="en">Homogenize and cool under continuous stirring until smooth cream forms</instruction>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_cream-mixer"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_magnetic-stirrer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_disintegration_02">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">2. Fill immersion vessel with 900 mL medium &amp; heat to 37.0°C</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</stepOrder>
+    <instruction xml:lang="en">Fill immersion vessel with 900 mL medium &amp; heat to 37.0°C</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_03"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_disintegration-apparatus"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_beaker"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_immersion-medium"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_suspension_01">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">1. Place Calamine &amp; Zinc Oxide powders in Mortar</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</stepOrder>
+    <instruction xml:lang="en">Place Calamine &amp; Zinc Oxide powders in Mortar</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_02"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_mortar-pestle"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_calamine"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_zinc-oxide"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_weighing-boat">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Weighing Boats</rdfs:label>
+    <rdfs:comment xml:lang="en">Anti-static disposable polymer dishes for powder transfer.</rdfs:comment>
+    <sourceId xml:lang="en">weighing-boat</sourceId>
+    <description xml:lang="en">Anti-static disposable polymer dishes for powder transfer.</description>
+    <educationalNote xml:lang="en">Holding powders on the balance pan without contamination.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_weighing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_petri-dishes">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Petri Dishes</rdfs:label>
+    <rdfs:comment xml:lang="en">Shallow clear glass dishes.</rdfs:comment>
+    <sourceId xml:lang="en">petri-dishes</sourceId>
+    <description xml:lang="en">Shallow clear glass dishes.</description>
+    <educationalNote xml:lang="en">Inspecting cream texture and homogeneity.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_weighing_04">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">4. Select Paracetamol API Powder container</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</stepOrder>
+    <instruction xml:lang="en">Select Paracetamol API Powder container</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_05"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_powder-container"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_paracetamol"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Station_weighing">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Workstation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Weighing Station</rdfs:label>
+    <rdfs:comment xml:lang="en">Precision gravimetric measurement bench equipped with analytical and top-loading balances.</rdfs:comment>
+    <sourceId xml:lang="en">WS-01</sourceId>
+    <description xml:lang="en">Precision gravimetric measurement bench equipped with analytical and top-loading balances.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_timer">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Timer</rdfs:label>
+    <sourceId xml:lang="en">timer</sourceId>
+    <description xml:lang="en">Listed in the disintegration and dissolution experiment equipment lists.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Excipient">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Excipient</rdfs:label>
+    <rdfs:comment xml:lang="en">Inactive substance serving as vehicle, binder, stabilizer, or suspending agent, as defined in the project.</rdfs:comment>
+    <definition xml:lang="en">Inactive substance serving as vehicle, binder, stabilizer, or suspending agent, as defined in the project.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_uncoated-tablet">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Uncoated Paracetamol 500 mg Tablet</rdfs:label>
+    <rdfs:comment xml:lang="en">Test item named in the disintegration simulation.</rdfs:comment>
+    <sourceId xml:lang="en">uncoated-tablet</sourceId>
+    <description xml:lang="en">Test item named in the disintegration simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_distilled-water">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Distilled Water</rdfs:label>
+    <rdfs:comment xml:lang="en">Solvent/vehicle named in the solution preparation simulation.</rdfs:comment>
+    <sourceId xml:lang="en">distilled-water</sourceId>
+    <description xml:lang="en">Solvent/vehicle named in the solution preparation simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_uv-spectrophotometer-readout">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">UV Spectrophotometer Readout</rdfs:label>
+    <sourceId xml:lang="en">uv-spectrophotometer-readout</sourceId>
+    <description xml:lang="en">Listed in the Dissolution Testing equipment list.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_digital-balance">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Digital Weighing Balance</rdfs:label>
+    <rdfs:comment xml:lang="en">Top-loading balance (0.01 g readability) for bulk excipients.</rdfs:comment>
+    <sourceId xml:lang="en">digital-balance</sourceId>
+    <description xml:lang="en">Top-loading balance (0.01 g readability) for bulk excipients.</description>
+    <educationalNote xml:lang="en">Rapid weighing of larger excipient quantities.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_weighing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_suspension_03">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">3. Wet powder mass with Glycerin (levigating agent)</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</stepOrder>
+    <instruction xml:lang="en">Wet powder mass with Glycerin (levigating agent)</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_04"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_mortar-pestle"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_glycerin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_volumetric-flask">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Volumetric Flasks</rdfs:label>
+    <rdfs:comment xml:lang="en">Class A calibrated pear-shaped flasks.</rdfs:comment>
+    <sourceId xml:lang="en">volumetric-flask</sourceId>
+    <description xml:lang="en">Class A calibrated pear-shaped flasks.</description>
+    <educationalNote xml:lang="en">Making solutions up to an exact final volume.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment_SolutionPreparation">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PreparationExperiment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Solution Preparation (5% w/v NaCl)</rdfs:label>
+    <rdfs:comment xml:lang="en">Prepare 100 mL of 5% w/v sodium chloride solution by calculation, weighing, dissolution, quantitative transfer, and dilution to mark.</rdfs:comment>
+    <sourceId xml:lang="en">exp-solution</sourceId>
+    <displayName xml:lang="en">Solution Preparation (5% w/v NaCl)</displayName>
+    <description xml:lang="en">Prepare 100 mL of 5% w/v sodium chloride solution by calculation, weighing, dissolution, quantitative transfer, and dilution to mark.</description>
+    <category xml:lang="en">Pharmaceutical Calculations &amp; Compounding</category>
+    <difficulty xml:lang="en">Beginner</difficulty>
+    <estimatedDuration xml:lang="en">8 mins</estimatedDuration>
+    <educationalNote xml:lang="en">Project simulation: dissolve NaCl in about 60 mL water, transfer to a 100 mL volumetric flask, then add water to the 100 mL mark. Project warns against dissolving directly in a full-volume volumetric flask.</educationalNote>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_analytical-balance"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_beaker"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_graduated-cylinder"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_volumetric-flask"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_stirring-rod"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_funnel"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_reagent-bottles"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_sodium-chloride"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_distilled-water"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_01"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_02"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_03"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_04"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_05"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_06"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_SolutionTargetMass"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_SolutionFinalVolume"/>
+    <hasReadinessRule rdf:resource="https://pharmalab.example.org/ontology#Rule_Solution"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_SolutionSequence"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_SolutionTransfer"/>
+    <relatedLearningTopic rdf:resource="https://pharmalab.example.org/ontology#Topic_PharmCalc"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_PercentWV"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Meniscus"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_ClassAGlassware"/>
+    <hasSimulationOutcome rdf:resource="https://pharmalab.example.org/ontology#Outcome_SolutionPrepared"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_Dissolution">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution Concepts &amp; Profiles</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module covers dissolution kinetics, USP Apparatus I versus II, sink conditions, and Q-value.</rdfs:comment>
+    <description xml:lang="en">Project learning module covers dissolution kinetics, USP Apparatus I versus II, sink conditions, and Q-value.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Safety_HeatingGlassware">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SafetyConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Safe heating and glassware handling</rdfs:label>
+    <definition xml:lang="en">General safety topic included in the project's Laboratory Safety &amp; GLP learning module.</definition>
+    <rdfs:comment xml:lang="en">The project learning module lists safe heating and glassware handling as laboratory safety topics.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_Solutions">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Solutions and Concentrations</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module covers dissolution, solubility, homogeneous mixtures, and q.s. final volume.</rdfs:comment>
+    <description xml:lang="en">Project learning module covers dissolution, solubility, homogeneous mixtures, and q.s. final volume.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_phosphate-buffer">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Phosphate Buffer (pH 6.8)</rdfs:label>
+    <rdfs:comment xml:lang="en">Dissolution medium named in the dissolution simulation.</rdfs:comment>
+    <sourceId xml:lang="en">phosphate-buffer</sourceId>
+    <description xml:lang="en">Dissolution medium named in the dissolution simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_cream-mixer">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Cream Preparation Homogenizer</rdfs:label>
+    <rdfs:comment xml:lang="en">Overhead laboratory paddle/turbine mixer.</rdfs:comment>
+    <sourceId xml:lang="en">cream-mixer</sourceId>
+    <description xml:lang="en">Overhead laboratory paddle/turbine mixer.</description>
+    <educationalNote xml:lang="en">Emulsifying oil-in-water creams.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_Suspensions">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Pharmaceutical Suspensions</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module covers coarse dispersions, Stokes Law, wetting agents, flocculation, and sedimentation volume.</rdfs:comment>
+    <description xml:lang="en">Project learning module covers coarse dispersions, Stokes Law, wetting agents, flocculation, and sedimentation volume.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#PharmaLabOntology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">PharmaLab Educational Laboratory Ontology</rdfs:label>
+    <rdfs:comment xml:lang="en">Built from the uploaded PharmaLab project source: public/js/core/catalog.js, public/js/engine/experimentEngine.js, public/js/scene/labScene.js, and public/js/ui/views.js. This ontology represents the educational simulations and statements present in that project; it is not a substitute for validated institutional procedures or current pharmacopoeial texts.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Main modeling pattern: Experiment individuals link to Workstation, Equipment, Material, ordered ProcedureStep individuals, LearningTopic, LearningConcept, SafetyConcept, CommonMistake, MeasurementParameter, ReadinessRule, and SimulationOutcome. ReadinessRule instances are descriptive records of application-level sequence/threshold logic; no SWRL rules or executable reasoner rules are claimed in this first ontology version.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_stearic-acid">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Stearic Acid</rdfs:label>
+    <rdfs:comment xml:lang="en">Named oil-phase component in the cream simulation.</rdfs:comment>
+    <sourceId xml:lang="en">stearic-acid</sourceId>
+    <description xml:lang="en">Named oil-phase component in the cream simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment_CreamEmulsionPreparation">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PreparationExperiment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Cream Emulsion Preparation (O/W)</rdfs:label>
+    <rdfs:comment xml:lang="en">Prepare an oil-in-water vanishing cream by preparing aqueous and oil phases, heating both to 70°C, combining, and homogenizing while cooling.</rdfs:comment>
+    <rdfs:comment xml:lang="en">Source discrepancy: catalog.js specifies 70°C ±2°C; experimentEngine.js displays feedback as 70°C ±1°C. This ontology records the catalog value as the target and flags the discrepancy for project-owner review.</rdfs:comment>
+    <sourceId xml:lang="en">exp-cream</sourceId>
+    <displayName xml:lang="en">Cream Emulsion Preparation (O/W)</displayName>
+    <description xml:lang="en">Prepare an oil-in-water vanishing cream by preparing aqueous and oil phases, heating both to 70°C, combining, and homogenizing while cooling.</description>
+    <category xml:lang="en">Semi-Solid Formulations</category>
+    <difficulty xml:lang="en">Intermediate</difficulty>
+    <estimatedDuration xml:lang="en">10 mins</estimatedDuration>
+    <educationalNote xml:lang="en">Catalog says heat both phases to 70°C ±2°C. The simulation engine sets both to 70°C and its feedback says ±1°C; this ontology preserves the catalog target and flags this internal discrepancy in provenance notes.</educationalNote>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_beaker"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_hot-plate"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_magnetic-stirrer"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_cream-mixer"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_measuring-tools"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_petri-dishes"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_purified-water"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_glycerin"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_potassium-hydroxide"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_stearic-acid"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_cetyl-alcohol"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_01"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_02"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_03"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_04"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_05"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_CreamCatalogTargetTemperature"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_CreamCatalogTemperatureTolerance"/>
+    <hasReadinessRule rdf:resource="https://pharmalab.example.org/ontology#Rule_Cream"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_CreamSequence"/>
+    <relatedLearningTopic rdf:resource="https://pharmalab.example.org/ontology#Topic_Emulsions"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Excipient"/>
+    <hasSimulationOutcome rdf:resource="https://pharmalab.example.org/ontology#Outcome_CreamPrepared"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_solution_05">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">5. Transfer solution into 100 mL Volumetric Flask</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</stepOrder>
+    <instruction xml:lang="en">Transfer solution into 100 mL Volumetric Flask</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_06"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_funnel"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_volumetric-flask"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment_DissolutionTesting">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#EvaluationExperiment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution Testing (USP Apparatus II)</rdfs:label>
+    <rdfs:comment xml:lang="en">Simulated USP II paddle dissolution run using 900 mL pH 6.8 buffer at 37°C and 50 rpm, with samples at 5, 10, 15, 30, and 45 minutes.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The simulation engine uses a fixed release table (5:24%, 10:48%, 15:68%, 30:87%, 45:96%). These are scripted educational values, not measured laboratory data.</rdfs:comment>
+    <sourceId xml:lang="en">exp-dissolution</sourceId>
+    <displayName xml:lang="en">Dissolution Testing (USP Apparatus II)</displayName>
+    <description xml:lang="en">Simulated USP II paddle dissolution run using 900 mL pH 6.8 buffer at 37°C and 50 rpm, with samples at 5, 10, 15, 30, and 45 minutes.</description>
+    <category xml:lang="en">Quality Control &amp; Biopharmaceutics</category>
+    <difficulty xml:lang="en">Advanced</difficulty>
+    <estimatedDuration xml:lang="en">12 mins</estimatedDuration>
+    <educationalNote xml:lang="en">Project simulation displays Q ≥80% at 30 min and its scripted 30-minute release is 87%; this is a demo dataset, not experimental evidence.</educationalNote>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_qc"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_dissolution-apparatus"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_pipette"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_timer"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_sampling-pipette-cannula"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_uv-spectrophotometer-readout"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_phosphate-buffer"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_tablet"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_01"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_02"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_03"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_04"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DissolutionMediumVolume"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DissolutionTemperature"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DissolutionPaddleSpeed"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DissolutionQThreshold"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_Dissolution30MinRelease"/>
+    <hasReadinessRule rdf:resource="https://pharmalab.example.org/ontology#Rule_Dissolution"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_DissolutionSequence"/>
+    <relatedLearningTopic rdf:resource="https://pharmalab.example.org/ontology#Topic_Dissolution"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_QValue"/>
+    <hasSimulationOutcome rdf:resource="https://pharmalab.example.org/ontology#Outcome_DissolutionPass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment_TabletDisintegrationTest">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#EvaluationExperiment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Tablet Disintegration Test</rdfs:label>
+    <rdfs:comment xml:lang="en">Simulated disintegration test on uncoated Paracetamol 500 mg tablets in a 37°C ±0.5°C medium; compare with the project's 15-minute limit.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The engine simulates complete disintegration at 9 minutes. The ontology does not assert that this is a real-world test result.</rdfs:comment>
+    <sourceId xml:lang="en">exp-disintegration</sourceId>
+    <displayName xml:lang="en">Tablet Disintegration Test</displayName>
+    <description xml:lang="en">Simulated disintegration test on uncoated Paracetamol 500 mg tablets in a 37°C ±0.5°C medium; compare with the project's 15-minute limit.</description>
+    <category xml:lang="en">Quality Control (Solid Dosage)</category>
+    <difficulty xml:lang="en">Intermediate</difficulty>
+    <estimatedDuration xml:lang="en">7 mins</estimatedDuration>
+    <educationalNote xml:lang="en">Project cites USP &lt;701&gt; / BP and uses ≤15 min as its educational acceptance criterion; verify the applicable current monograph before real laboratory use.</educationalNote>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_qc"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_disintegration-apparatus"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_beaker"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_measuring-tools"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_immersion-heater"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_timer"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_uncoated-tablet"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_immersion-medium"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_01"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_02"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_03"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_04"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_05"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DisintegrationTargetTemperature"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DisintegrationTemperatureTolerance"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_DisintegrationLimit"/>
+    <hasReadinessRule rdf:resource="https://pharmalab.example.org/ontology#Rule_Disintegration"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_DisintegrationSequence"/>
+    <relatedLearningTopic rdf:resource="https://pharmalab.example.org/ontology#Topic_TabletTesting"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Disintegration"/>
+    <hasSimulationOutcome rdf:resource="https://pharmalab.example.org/ontology#Outcome_DisintegrationPass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_pipette">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Volumetric &amp; Graduated Pipettes</rdfs:label>
+    <rdfs:comment xml:lang="en">Precision liquid transfer tubes used with safety bulbs.</rdfs:comment>
+    <sourceId xml:lang="en">pipette</sourceId>
+    <description xml:lang="en">Precision liquid transfer tubes used with safety bulbs.</description>
+    <educationalNote xml:lang="en">Delivering exact aliquots.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_mortar-pestle">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Porcelain Mortar and Pestle</rdfs:label>
+    <rdfs:comment xml:lang="en">Heavy unglazed interior bowl and pestle.</rdfs:comment>
+    <sourceId xml:lang="en">mortar-pestle</sourceId>
+    <description xml:lang="en">Heavy unglazed interior bowl and pestle.</description>
+    <educationalNote xml:lang="en">Triturating powders and levigating suspensions.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DissolutionPaddleSpeed">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution paddle speed</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation setting.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</numericValue>
+    <unit xml:lang="en">rpm</unit>
+    <description xml:lang="en">Project simulation setting.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_disintegration_03">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">3. Place tablet into basket-rack assembly</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</stepOrder>
+    <instruction xml:lang="en">Place tablet into basket-rack assembly</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_04"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_disintegration-apparatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DisintegrationTargetTemperature">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Disintegration bath target temperature</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation target.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</numericValue>
+    <unit xml:lang="en">°C</unit>
+    <description xml:lang="en">Project simulation target.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_calamine">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Calamine</rdfs:label>
+    <rdfs:comment xml:lang="en">Insoluble powder named in suspension preparation.</rdfs:comment>
+    <sourceId xml:lang="en">calamine</sourceId>
+    <description xml:lang="en">Insoluble powder named in suspension preparation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#educationalNote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_suspension_02">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">2. Triturate powders thoroughly with Pestle</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</stepOrder>
+    <instruction xml:lang="en">Triturate powders thoroughly with Pestle</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_03"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_mortar-pestle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_TabletTesting">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Tablet Disintegration Testing</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module covers physical QC, disintegration time, and the project's stated temperature and time limits.</rdfs:comment>
+    <description xml:lang="en">Project learning module covers physical QC, disintegration time, and the project's stated temperature and time limits.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_cream_01">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">1. Prepare Aqueous Phase (Purified Water + Glycerin + KOH)</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</stepOrder>
+    <instruction xml:lang="en">Prepare Aqueous Phase (Purified Water + Glycerin + KOH)</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_02"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_purified-water"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_glycerin"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_potassium-hydroxide"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_SolutionFinalVolume">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Solution final volume</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation final volume.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</numericValue>
+    <unit xml:lang="en">mL</unit>
+    <description xml:lang="en">Project simulation final volume.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DissolutionQThreshold">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution Q threshold</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation acceptance target.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</numericValue>
+    <unit xml:lang="en">%</unit>
+    <description xml:lang="en">Project simulation acceptance target.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Outcome_WeighingInRange">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SimulationOutcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Weight within 2.45–2.55 g educational target window.</rdfs:label>
+    <outcomeText xml:lang="en">Weight within 2.45–2.55 g educational target window.</outcomeText>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_LabSafety">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Laboratory Safety &amp; GLP</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module mentions PPE selection (lab coat, nitrile gloves, splash goggles), SDS interpretation, chemical handling, safe heating, and glassware handling.</rdfs:comment>
+    <description xml:lang="en">Project learning module mentions PPE selection (lab coat, nitrile gloves, splash goggles), SDS interpretation, chemical handling, safe heating, and glassware handling.</description>
+    <hasSafetyConcept rdf:resource="https://pharmalab.example.org/ontology#Safety_SDS"/>
+    <hasSafetyConcept rdf:resource="https://pharmalab.example.org/ontology#Safety_PPE"/>
+    <hasSafetyConcept rdf:resource="https://pharmalab.example.org/ontology#Safety_HeatingGlassware"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Rule_Solution">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ReadinessRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Solution preparation readiness</rdfs:label>
+    <rdfs:comment xml:lang="en">Simulation step order; final meniscus is confirmed in the UI.</rdfs:comment>
+    <ruleExpression xml:lang="en">Correct 5.00 g calculation; weighing; dissolution in approximately 60 mL; stirring; quantitative transfer; q.s. to 100 mL.</ruleExpression>
+    <ruleStatus xml:lang="en">Descriptive project rule; requires application logic to evaluate.</ruleStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_weighing_03">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">3. Press TARE button to zero vessel mass</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</stepOrder>
+    <instruction xml:lang="en">Press TARE button to zero vessel mass</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_04"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_analytical-balance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DisintegrationTemperatureTolerance">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Disintegration bath temperature tolerance</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation tolerance.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5</numericValue>
+    <unit xml:lang="en">°C</unit>
+    <description xml:lang="en">Project simulation tolerance.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_immersion-medium">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Immersion Medium</rdfs:label>
+    <rdfs:comment xml:lang="en">Medium used by the disintegration simulation; catalog describes simulated gastric medium.</rdfs:comment>
+    <sourceId xml:lang="en">immersion-medium</sourceId>
+    <description xml:lang="en">Medium used by the disintegration simulation; catalog describes simulated gastric medium.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_beaker">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Borosilicate Beakers</rdfs:label>
+    <rdfs:comment xml:lang="en">Graduated glass vessels with pouring spout.</rdfs:comment>
+    <sourceId xml:lang="en">beaker</sourceId>
+    <description xml:lang="en">Graduated glass vessels with pouring spout.</description>
+    <educationalNote xml:lang="en">Initial dissolution, heating, and mixing of liquids.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_dissolution_02">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">2. Drop tablet into USP Apparatus II vessel &amp; set 50 rpm</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</stepOrder>
+    <instruction xml:lang="en">Drop tablet into USP Apparatus II vessel &amp; set 50 rpm</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_03"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_dissolution-apparatus"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_tablet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_weighing_05">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">5. Dispense powder to target 2.50 g (±0.05 g) and confirm</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</stepOrder>
+    <instruction xml:lang="en">Dispense powder to target 2.50 g (±0.05 g) and confirm</instruction>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_analytical-balance"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_spatula"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment_SuspensionPreparation">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PreparationExperiment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Suspension Preparation (Calamine)</rdfs:label>
+    <rdfs:comment xml:lang="en">Prepare a calamine and zinc oxide suspension by trituration, wetting with glycerin, adding tragacanth, and geometric dilution.</rdfs:comment>
+    <rdfs:comment xml:lang="en">The simulation engine displays F = 0.94 as a scripted result; the project does not expose a measurement procedure for deriving this value.</rdfs:comment>
+    <sourceId xml:lang="en">exp-suspension</sourceId>
+    <displayName xml:lang="en">Suspension Preparation (Calamine)</displayName>
+    <description xml:lang="en">Prepare a calamine and zinc oxide suspension by trituration, wetting with glycerin, adding tragacanth, and geometric dilution.</description>
+    <category xml:lang="en">Disperse Systems</category>
+    <difficulty xml:lang="en">Intermediate</difficulty>
+    <estimatedDuration xml:lang="en">8 mins</estimatedDuration>
+    <educationalNote xml:lang="en">Project simulation ends at 100 mL and displays F = 0.94 as a simulated outcome.</educationalNote>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_mortar-pestle"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_graduated-cylinder"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_beaker"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_stirring-rod"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_test-tubes"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_calamine"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_zinc-oxide"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_glycerin"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_tragacanth"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_purified-water"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_01"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_02"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_03"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_04"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_05"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_SuspensionFinalVolume"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_SuspensionSedimentationRatio"/>
+    <hasReadinessRule rdf:resource="https://pharmalab.example.org/ontology#Rule_Suspension"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_SuspensionSequence"/>
+    <relatedLearningTopic rdf:resource="https://pharmalab.example.org/ontology#Topic_Suspensions"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Trituration"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Levigation"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Suspension"/>
+    <hasSimulationOutcome rdf:resource="https://pharmalab.example.org/ontology#Outcome_SuspensionPrepared"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_disintegration_05">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">5. Evaluate disintegration time against USP ≤ 15 min standard</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</stepOrder>
+    <instruction xml:lang="en">Evaluate disintegration time against USP ≤ 15 min standard</instruction>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_weighing_01">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">1. Select Weighing Boat from bench</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</stepOrder>
+    <instruction xml:lang="en">Select Weighing Boat from bench</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_02"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_weighing-boat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_zinc-oxide">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Zinc Oxide</rdfs:label>
+    <rdfs:comment xml:lang="en">Insoluble powder named in suspension preparation.</rdfs:comment>
+    <sourceId xml:lang="en">zinc-oxide</sourceId>
+    <description xml:lang="en">Insoluble powder named in suspension preparation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_cream_04">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">4. Add Aqueous Phase slowly into Oil Phase at matched temperature</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</stepOrder>
+    <instruction xml:lang="en">Add Aqueous Phase slowly into Oil Phase at matched temperature</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_05"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Outcome_CreamPrepared">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SimulationOutcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Simulation displays smooth pearlescent O/W cream after cooling.</rdfs:label>
+    <outcomeText xml:lang="en">Simulation displays smooth pearlescent O/W cream after cooling.</outcomeText>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_powder-container">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Powder Storage Containers</rdfs:label>
+    <rdfs:comment xml:lang="en">Amber airtight stock jars.</rdfs:comment>
+    <sourceId xml:lang="en">powder-container</sourceId>
+    <description xml:lang="en">Amber airtight stock jars.</description>
+    <educationalNote xml:lang="en">Storing pharmaceutical powders.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_weighing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_Underweight">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Final powder mass below 2.45 g</rdfs:label>
+    <warningText xml:lang="en">Add powder incrementally until within the educational 2.45–2.55 g interval.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#outcomeText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_cream_02">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">2. Prepare Oil Phase (Stearic Acid + Cetyl Alcohol)</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</stepOrder>
+    <instruction xml:lang="en">Prepare Oil Phase (Stearic Acid + Cetyl Alcohol)</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_03"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_stearic-acid"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_cetyl-alcohol"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_Dissolution30MinRelease">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Simulated release at 30 min</rdfs:label>
+    <rdfs:comment xml:lang="en">Hard-coded demo value in the simulation engine.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">87</numericValue>
+    <unit xml:lang="en">%</unit>
+    <description xml:lang="en">Hard-coded demo value in the simulation engine.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#usesMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_graduated-cylinder">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Graduated Cylinders</rdfs:label>
+    <rdfs:comment xml:lang="en">Tall narrow cylinders marked in mL.</rdfs:comment>
+    <sourceId xml:lang="en">graduated-cylinder</sourceId>
+    <description xml:lang="en">Tall narrow cylinders marked in mL.</description>
+    <educationalNote xml:lang="en">Measuring solvent volumes.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_EquipmentGuide">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Pharmaceutical Equipment Guide</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module compares analytical and top-loading balances and graduated cylinders versus volumetric flasks.</rdfs:comment>
+    <description xml:lang="en">Project learning module compares analytical and top-loading balances and graduated cylinders versus volumetric flasks.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_measuring-tools">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Digital Thermometer &amp; pH Meter</rdfs:label>
+    <rdfs:comment xml:lang="en">Immersion probes for temperature and pH verification.</rdfs:comment>
+    <sourceId xml:lang="en">measuring-tools</sourceId>
+    <description xml:lang="en">Immersion probes for temperature and pH verification.</description>
+    <educationalNote xml:lang="en">Checking temperature and pH in the simulation.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_IntroLab">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Introduction to Pharmaceutical Laboratory</rdfs:label>
+    <rdfs:comment xml:lang="en">Overview of compounding, analytical workflows, GLP, precision measurement, and the four lab zones.</rdfs:comment>
+    <description xml:lang="en">Overview of compounding, analytical workflows, GLP, precision measurement, and the four lab zones.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Outcome_SuspensionPrepared">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SimulationOutcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Simulation displays 100 mL suspension and F = 0.94.</rdfs:label>
+    <outcomeText xml:lang="en">Simulation displays 100 mL suspension and F = 0.94.</outcomeText>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_immersion-heater">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Immersion Heater</rdfs:label>
+    <sourceId xml:lang="en">immersion-heater</sourceId>
+    <description xml:lang="en">Listed in the Tablet Disintegration Test equipment list.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_QValue">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Q-Value</rdfs:label>
+    <rdfs:comment xml:lang="en">Specified percentage of labeled drug dissolved within a defined time, as described in project learning content.</rdfs:comment>
+    <definition xml:lang="en">Specified percentage of labeled drug dissolved within a defined time, as described in project learning content.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment_PowderWeighing">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PreparationExperiment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Powder Weighing (Analytical Balance)</rdfs:label>
+    <rdfs:comment xml:lang="en">Precision gravimetric weighing of Paracetamol API powder using an analytical balance, weighing boat, and spatula.</rdfs:comment>
+    <sourceId xml:lang="en">exp-weighing</sourceId>
+    <displayName xml:lang="en">Powder Weighing (Analytical Balance)</displayName>
+    <description xml:lang="en">Precision gravimetric weighing of Paracetamol API powder using an analytical balance, weighing boat, and spatula.</description>
+    <category xml:lang="en">Pharmaceutical Measurement</category>
+    <difficulty xml:lang="en">Beginner</difficulty>
+    <estimatedDuration xml:lang="en">5 mins</estimatedDuration>
+    <educationalNote xml:lang="en">Project educational target: 2.50 g ±0.05 g; acceptable interval 2.45–2.55 g. Project notes tare the vessel in place and avoid weighing directly on the pan.</educationalNote>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_weighing"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_analytical-balance"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_weighing-boat"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_spatula"/>
+    <requiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_powder-container"/>
+    <usesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_paracetamol"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_01"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_02"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_03"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_04"/>
+    <hasProcedureStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_05"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_WeighingTarget"/>
+    <hasMeasurementParameter rdf:resource="https://pharmalab.example.org/ontology#Parameter_WeighingTolerance"/>
+    <hasReadinessRule rdf:resource="https://pharmalab.example.org/ontology#Rule_Weighing"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_WeighBeforeSetup"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_Underweight"/>
+    <hasCommonMistake rdf:resource="https://pharmalab.example.org/ontology#Mistake_Overweight"/>
+    <relatedLearningTopic rdf:resource="https://pharmalab.example.org/ontology#Topic_IntroLab"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_API"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_Tare"/>
+    <hasLearningConcept rdf:resource="https://pharmalab.example.org/ontology#Concept_DraftShield"/>
+    <hasSimulationOutcome rdf:resource="https://pharmalab.example.org/ontology#Outcome_WeighingInRange"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_disintegration_04">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">4. Run Disintegration Test &amp; monitor breakup</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</stepOrder>
+    <instruction xml:lang="en">Run Disintegration Test &amp; monitor breakup</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_05"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_disintegration-apparatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_reagent-bottles">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Chemical Reagent Bottles</rdfs:label>
+    <rdfs:comment xml:lang="en">Labeled borosilicate bottles containing distilled water and solvents.</rdfs:comment>
+    <sourceId xml:lang="en">reagent-bottles</sourceId>
+    <description xml:lang="en">Labeled borosilicate bottles containing distilled water and solvents.</description>
+    <educationalNote xml:lang="en">Dispensing purified solvents and standard reagents.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_SolutionSequence">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Adding solvent before weighing NaCl or stirring before adding water</rdfs:label>
+    <warningText xml:lang="en">Follow the sequence: calculate, weigh, add solvent, stir, transfer, dilute to mark.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_spatula">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Stainless Steel Spatulas</rdfs:label>
+    <rdfs:comment xml:lang="en">Double-ended micro and flat blades for powder handling.</rdfs:comment>
+    <sourceId xml:lang="en">spatula</sourceId>
+    <description xml:lang="en">Double-ended micro and flat blades for powder handling.</description>
+    <educationalNote xml:lang="en">Scooping and transferring small increments of powder.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_weighing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_solution_03">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">3. Add approximately 60 mL Distilled Water into Beaker and dissolve solute</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</stepOrder>
+    <instruction xml:lang="en">Add approximately 60 mL Distilled Water into Beaker and dissolve solute</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_04"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_beaker"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_sodium-chloride"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_distilled-water"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#requiresEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_tragacanth">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Tragacanth Suspending Agent</rdfs:label>
+    <rdfs:comment xml:lang="en">Suspending agent named in suspension preparation.</rdfs:comment>
+    <sourceId xml:lang="en">tragacanth</sourceId>
+    <description xml:lang="en">Suspending agent named in suspension preparation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_paracetamol">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Paracetamol API powder</rdfs:label>
+    <rdfs:comment xml:lang="en">Active pharmaceutical ingredient named in weighing simulation.</rdfs:comment>
+    <sourceId xml:lang="en">paracetamol</sourceId>
+    <description xml:lang="en">Active pharmaceutical ingredient named in weighing simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_hot-plate">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Thermostatic Hot Plate</rdfs:label>
+    <rdfs:comment xml:lang="en">Controlled surface heater with temperature feedback.</rdfs:comment>
+    <sourceId xml:lang="en">hot-plate</sourceId>
+    <description xml:lang="en">Controlled surface heater with temperature feedback.</description>
+    <educationalNote xml:lang="en">Heating aqueous and oil phases during cream compounding.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_SuspensionFinalVolume">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Suspension final volume</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation target volume.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</numericValue>
+    <unit xml:lang="en">mL</unit>
+    <description xml:lang="en">Project simulation target volume.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_PercentWV">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">% w/v</rdfs:label>
+    <rdfs:comment xml:lang="en">Grams of solute per 100 mL of final solution.</rdfs:comment>
+    <definition xml:lang="en">Grams of solute per 100 mL of final solution.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_dissolution-apparatus">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution Testing Apparatus (USP II)</rdfs:label>
+    <rdfs:comment xml:lang="en">Six-vessel thermostatted paddle tester; project describes 37°C ±0.5°C.</rdfs:comment>
+    <sourceId xml:lang="en">dissolution-apparatus</sourceId>
+    <description xml:lang="en">Six-vessel thermostatted paddle tester; project describes 37°C ±0.5°C.</description>
+    <educationalNote xml:lang="en">Quantifying active drug release rate over time.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_qc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_Emulsions">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Emulsions &amp; Semi-Solid Creams</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module covers O/W and W/O emulsions, HLB, creaming versus cracking, and phase temperature.</rdfs:comment>
+    <description xml:lang="en">Project learning module covers O/W and W/O emulsions, HLB, creaming versus cracking, and phase temperature.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DisintegrationLimit">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Disintegration acceptance limit</rdfs:label>
+    <rdfs:comment xml:lang="en">Project educational acceptance criterion.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</numericValue>
+    <unit xml:lang="en">min</unit>
+    <description xml:lang="en">Project educational acceptance criterion.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_funnel">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Glass Funnels</rdfs:label>
+    <rdfs:comment xml:lang="en">Conical short-stem funnels.</rdfs:comment>
+    <sourceId xml:lang="en">funnel</sourceId>
+    <description xml:lang="en">Conical short-stem funnels.</description>
+    <educationalNote xml:lang="en">Transferring solutions into narrow-neck flasks.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Trituration">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Trituration</rdfs:label>
+    <rdfs:comment xml:lang="en">Grinding a solid in a mortar and pestle to reduce particle size.</rdfs:comment>
+    <definition xml:lang="en">Grinding a solid in a mortar and pestle to reduce particle size.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_solution_02">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">2. Weigh calculated 5.00 g NaCl on balance</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</stepOrder>
+    <instruction xml:lang="en">Weigh calculated 5.00 g NaCl on balance</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_03"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_analytical-balance"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_sodium-chloride"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#QualityControlTest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#Experiment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_ClassAGlassware">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Class A Glassware</rdfs:label>
+    <rdfs:comment xml:lang="en">Volumetric glassware described by the project as having high accuracy.</rdfs:comment>
+    <definition xml:lang="en">Volumetric glassware described by the project as having high accuracy.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_DissolutionSequence">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Starting before medium equilibration or evaluating before all samples</rdfs:label>
+    <warningText xml:lang="en">Equilibrate medium, start paddle, collect all scheduled samples, then evaluate.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_disintegration_01">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">1. Select Uncoated Paracetamol 500 mg Tablet batch</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</stepOrder>
+    <instruction xml:lang="en">Select Uncoated Paracetamol 500 mg Tablet batch</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_disintegration_02"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_uncoated-tablet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#sourceFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_WeighingTolerance">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Weighing tolerance</rdfs:label>
+    <rdfs:comment xml:lang="en">Educational tolerance in this project.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.05</numericValue>
+    <unit xml:lang="en">g</unit>
+    <description xml:lang="en">Educational tolerance in this project.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_suspension_04">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">4. Incorporate Tragacanth suspending agent</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</stepOrder>
+    <instruction xml:lang="en">Incorporate Tragacanth suspending agent</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_suspension_05"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_tragacanth"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_DraftShield">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Draft Shield</rdfs:label>
+    <rdfs:comment xml:lang="en">Glass enclosure around analytical balance pan to reduce air-current effects.</rdfs:comment>
+    <definition xml:lang="en">Glass enclosure around analytical balance pan to reduce air-current effects.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_dissolution_04">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">4. Analyze UV absorbance &amp; verify Q ≥ 80% at 30 min</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</stepOrder>
+    <instruction xml:lang="en">Analyze UV absorbance &amp; verify Q ≥ 80% at 30 min</instruction>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Outcome_DisintegrationPass">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SimulationOutcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Simulation sets complete breakup at 9 minutes and reports pass against ≤15 min.</rdfs:label>
+    <outcomeText xml:lang="en">Simulation sets complete breakup at 9 minutes and reports pass against ≤15 min.</outcomeText>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_dissolution_01">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">1. Prepare 900 mL Phosphate Buffer (pH 6.8) at 37.0°C</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</stepOrder>
+    <instruction xml:lang="en">Prepare 900 mL Phosphate Buffer (pH 6.8) at 37.0°C</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_02"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_dissolution-apparatus"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_phosphate-buffer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasPrerequisiteStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_test-tubes">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Graduated Test Tubes &amp; Rack</rdfs:label>
+    <rdfs:comment xml:lang="en">Clear glass tubes for sedimentation observation.</rdfs:comment>
+    <sourceId xml:lang="en">test-tubes</sourceId>
+    <description xml:lang="en">Clear glass tubes for sedimentation observation.</description>
+    <educationalNote xml:lang="en">Monitoring suspension settling ratio.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_weighing_02">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">2. Place Weighing Boat onto Analytical Balance pan</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</stepOrder>
+    <instruction xml:lang="en">Place Weighing Boat onto Analytical Balance pan</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_weighing_03"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_weighing-boat"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_analytical-balance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_cetyl-alcohol">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Cetyl Alcohol</rdfs:label>
+    <rdfs:comment xml:lang="en">Named oil-phase component in the cream simulation.</rdfs:comment>
+    <sourceId xml:lang="en">cetyl-alcohol</sourceId>
+    <description xml:lang="en">Named oil-phase component in the cream simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_sodium-chloride">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Sodium Chloride (NaCl)</rdfs:label>
+    <rdfs:comment xml:lang="en">Solute in the 5% w/v solution preparation simulation.</rdfs:comment>
+    <sourceId xml:lang="en">sodium-chloride</sourceId>
+    <description xml:lang="en">Solute in the 5% w/v solution preparation simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_SolutionTargetMass">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">NaCl target mass</rdfs:label>
+    <rdfs:comment xml:lang="en">For 100 mL of 5% w/v solution in project simulation.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.0</numericValue>
+    <unit xml:lang="en">g</unit>
+    <description xml:lang="en">For 100 mL of 5% w/v solution in project simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Safety_PPE">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SafetyConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Personal Protective Equipment (PPE)</rdfs:label>
+    <definition xml:lang="en">Project-listed PPE examples: lab coat, nitrile gloves, and splash goggles.</definition>
+    <rdfs:comment xml:lang="en">The project learning module names lab coat, nitrile gloves, and splash goggles as PPE examples.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_solution_06">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">6. Add Distilled Water q.s. to 100 mL meniscus mark</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</stepOrder>
+    <instruction xml:lang="en">Add Distilled Water q.s. to 100 mL meniscus mark</instruction>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_volumetric-flask"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_distilled-water"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_disintegration-apparatus">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Tablet Disintegration Apparatus</rdfs:label>
+    <rdfs:comment xml:lang="en">USP basket-rack assembly; project describes 29–32 cycles/min in a 37°C bath.</rdfs:comment>
+    <sourceId xml:lang="en">disintegration-apparatus</sourceId>
+    <description xml:lang="en">USP basket-rack assembly; project describes 29–32 cycles/min in a 37°C bath.</description>
+    <educationalNote xml:lang="en">Measuring tablet breakup time.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_qc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_potassium-hydroxide">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#PharmaceuticalSubstance"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Potassium Hydroxide (KOH)</rdfs:label>
+    <rdfs:comment xml:lang="en">Named as an aqueous-phase component in the cream simulation.</rdfs:comment>
+    <sourceId xml:lang="en">potassium-hydroxide</sourceId>
+    <description xml:lang="en">Named as an aqueous-phase component in the cream simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_SuspensionSedimentationRatio">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Simulated sedimentation volume ratio</rdfs:label>
+    <rdfs:comment xml:lang="en">Hard-coded displayed outcome in the simulation.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.94</numericValue>
+    <unit xml:lang="en">ratio</unit>
+    <description xml:lang="en">Hard-coded displayed outcome in the simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Rule_Disintegration">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ReadinessRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Disintegration test readiness</rdfs:label>
+    <rdfs:comment xml:lang="en">Educational simulation criterion; verify applicable product monograph/current pharmacopoeia for real testing.</rdfs:comment>
+    <ruleExpression xml:lang="en">Tablet selected; 900 mL medium set to 37.0°C; tablet loaded into basket; run until complete breakup; evaluate against project limit ≤15 min.</ruleExpression>
+    <ruleStatus xml:lang="en">Descriptive project rule; requires application logic to evaluate.</ruleStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#difficulty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Suspension">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Suspension</rdfs:label>
+    <rdfs:comment xml:lang="en">Heterogeneous two-phase dispersion of insoluble solid particles in a liquid vehicle.</rdfs:comment>
+    <definition xml:lang="en">Heterogeneous two-phase dispersion of insoluble solid particles in a liquid vehicle.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_solution_01">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">1. Calculate required NaCl mass for 100 mL of 5% w/v solution</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</stepOrder>
+    <instruction xml:lang="en">Calculate required NaCl mass for 100 mL of 5% w/v solution</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_Overweight">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Final powder mass above 2.55 g</rdfs:label>
+    <warningText xml:lang="en">Remove excess powder and re-check the displayed mass.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#LearningConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#stepRequiresEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#EvaluationExperiment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#QualityControlTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Safety_SDS">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SafetyConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Safety Data Sheet (SDS)</rdfs:label>
+    <rdfs:comment xml:lang="en">The project learning module describes SDS as detailing chemical hazards, handling, and first aid.</rdfs:comment>
+    <definition xml:lang="en">Safety Data Sheet detailing chemical hazards, handling, and first aid.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Disintegration">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Disintegration</rdfs:label>
+    <rdfs:comment xml:lang="en">Physical breakdown of a tablet into fragments; distinct from molecular dissolution.</rdfs:comment>
+    <definition xml:lang="en">Physical breakdown of a tablet into fragments; distinct from molecular dissolution.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_cream_03">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">3. Heat both Aqueous and Oil phases to 70°C on Hot Plate</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</stepOrder>
+    <instruction xml:lang="en">Heat both Aqueous and Oil phases to 70°C on Hot Plate</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_cream_04"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_hot-plate"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_measuring-tools"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_stirring-rod">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Glass Stirring Rods</rdfs:label>
+    <rdfs:comment xml:lang="en">Solid borosilicate rods with rounded tips.</rdfs:comment>
+    <sourceId xml:lang="en">stirring-rod</sourceId>
+    <description xml:lang="en">Solid borosilicate rods with rounded tips.</description>
+    <educationalNote xml:lang="en">Manual agitation and guiding liquid transfer.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_solution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_tablet">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Tablet</rdfs:label>
+    <rdfs:comment xml:lang="en">Test item named in the dissolution simulation.</rdfs:comment>
+    <sourceId xml:lang="en">tablet</sourceId>
+    <description xml:lang="en">Test item named in the dissolution simulation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasSafetyConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_DisintegrationSequence">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Loading basket before heating medium or evaluating before complete breakup</rdfs:label>
+    <warningText xml:lang="en">Set the bath temperature, load the basket, run the test, then evaluate.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_API">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Active Pharmaceutical Ingredient (API)</rdfs:label>
+    <rdfs:comment xml:lang="en">Component responsible for the therapeutic effect, as defined in the project learning module.</rdfs:comment>
+    <definition xml:lang="en">Component responsible for the therapeutic effect, as defined in the project learning module.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Workstation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Rule_Weighing">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ReadinessRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Weighing setup readiness</rdfs:label>
+    <rdfs:comment xml:lang="en">Simulation step order; not an independently executed OWL rule.</rdfs:comment>
+    <ruleExpression xml:lang="en">Boat selected; boat placed on analytical balance; tare completed; powder container selected before final mass confirmation.</ruleExpression>
+    <ruleStatus xml:lang="en">Descriptive project rule; requires application logic to evaluate.</ruleStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_solution_04">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">4. Stir with Glass Rod until clear homogeneous solution forms</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</stepOrder>
+    <instruction xml:lang="en">Stir with Glass Rod until clear homogeneous solution forms</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_solution_05"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_stirring-rod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasCommonMistake">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Topic_PharmCalc">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningTopic"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Pharmaceutical Calculations</rdfs:label>
+    <rdfs:comment xml:lang="en">Project learning module covers percentage strength, molarity, dilution equations, and aliquot methods.</rdfs:comment>
+    <description xml:lang="en">Project learning module covers percentage strength, molarity, dilution equations, and aliquot methods.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Outcome_SolutionPrepared">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SimulationOutcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">5% w/v NaCl solution simulation reaches 100 mL final mark.</rdfs:label>
+    <outcomeText xml:lang="en">5% w/v NaCl solution simulation reaches 100 mL final mark.</outcomeText>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasSimulationOutcome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_suspension_05">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">5. Add purified water vehicle gradually &amp; evaluate sedimentation</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</stepOrder>
+    <instruction xml:lang="en">Add purified water vehicle gradually &amp; evaluate sedimentation</instruction>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_graduated-cylinder"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_test-tubes"/>
+    <stepUsesMaterial rdf:resource="https://pharmalab.example.org/ontology#Material_purified-water"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_CreamCatalogTemperatureTolerance">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Cream phase temperature tolerance</rdfs:label>
+    <rdfs:comment xml:lang="en">Catalog target tolerance.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</numericValue>
+    <unit xml:lang="en">°C</unit>
+    <description xml:lang="en">Catalog target tolerance.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_WeighBeforeSetup">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Confirming weight before completing setup and tare</rdfs:label>
+    <warningText xml:lang="en">Complete boat selection, placement, and tare before confirming final weight.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_glycerin">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Glycerin</rdfs:label>
+    <rdfs:comment xml:lang="en">Named as aqueous-phase component in cream preparation and levigating agent in suspension preparation.</rdfs:comment>
+    <sourceId xml:lang="en">glycerin</sourceId>
+    <description xml:lang="en">Named as aqueous-phase component in cream preparation and levigating agent in suspension preparation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#ReadinessRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Rule_Suspension">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ReadinessRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Suspension preparation readiness</rdfs:label>
+    <rdfs:comment xml:lang="en">Simulation sequence and scripted final ratio.</rdfs:comment>
+    <ruleExpression xml:lang="en">Powders loaded and triturated; glycerin levigation; tragacanth addition; gradual vehicle addition to 100 mL.</ruleExpression>
+    <ruleStatus xml:lang="en">Descriptive project rule; requires application logic to evaluate.</ruleStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_CreamCatalogTargetTemperature">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Cream phase target temperature</rdfs:label>
+    <rdfs:comment xml:lang="en">Catalog target is 70°C ±2°C.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</numericValue>
+    <unit xml:lang="en">°C</unit>
+    <description xml:lang="en">Catalog target is 70°C ±2°C.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#tolerance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Station_formulation">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Workstation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Formulation Station</rdfs:label>
+    <rdfs:comment xml:lang="en">Semi-solid and disperse-system compounding bench.</rdfs:comment>
+    <sourceId xml:lang="en">WS-03</sourceId>
+    <description xml:lang="en">Semi-solid and disperse-system compounding bench.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#PharmaceuticalSubstance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DissolutionMediumVolume">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution medium volume</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation setup.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">900</numericValue>
+    <unit xml:lang="en">mL</unit>
+    <description xml:lang="en">Project simulation setup.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Rule_Cream">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ReadinessRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Cream preparation readiness</rdfs:label>
+    <rdfs:comment xml:lang="en">Catalog target 70°C ±2°C; engine feedback text differs slightly and should be reconciled before real use.</rdfs:comment>
+    <ruleExpression xml:lang="en">Aqueous and oil phases prepared; both heated to the project target; aqueous phase added to oil phase; homogenization/cooling completed.</ruleExpression>
+    <ruleStatus xml:lang="en">Descriptive project rule; requires application logic to evaluate.</ruleStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasNextStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Step_exp_dissolution_03">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ProcedureStep"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">3. Collect timed aliquots (5, 10, 15, 30, 45 min)</rdfs:label>
+    <stepOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</stepOrder>
+    <instruction xml:lang="en">Collect timed aliquots (5, 10, 15, 30, 45 min)</instruction>
+    <hasNextStep rdf:resource="https://pharmalab.example.org/ontology#Step_exp_dissolution_04"/>
+    <stepRequiresEquipment rdf:resource="https://pharmalab.example.org/ontology#Equipment_pipette"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#isSimulationOnly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_magnetic-stirrer">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Magnetic Stirrer</rdfs:label>
+    <rdfs:comment xml:lang="en">Rotating magnetic field unit driving PTFE stir bars.</rdfs:comment>
+    <sourceId xml:lang="en">magnetic-stirrer</sourceId>
+    <description xml:lang="en">Rotating magnetic field unit driving PTFE stir bars.</description>
+    <educationalNote xml:lang="en">Continuous homogeneous mixing.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_formulation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#warningText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasReadinessRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#formula">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_sampling-pipette-cannula">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Sampling Pipette/Cannula</rdfs:label>
+    <sourceId xml:lang="en">sampling-pipette-cannula</sourceId>
+    <description xml:lang="en">Listed in the Dissolution Testing equipment list.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Outcome_DissolutionPass">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#SimulationOutcome"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Simulation hard-codes 87% release at 30 minutes and reports pass against Q ≥80%.</rdfs:label>
+    <outcomeText xml:lang="en">Simulation hard-codes 87% release at 30 minutes and reports pass against Q ≥80%.</outcomeText>
+    <isSimulationOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isSimulationOnly>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#SimulationOutcome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#sourceId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Rule_Dissolution">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#ReadinessRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution test readiness</rdfs:label>
+    <rdfs:comment xml:lang="en">The project uses a scripted profile; 87% at 30 min is simulated, not measured.</rdfs:comment>
+    <ruleExpression xml:lang="en">900 mL pH 6.8 buffer at 37°C; tablet introduced and paddle set to 50 rpm; collect all five timepoints; evaluate Q at 30 min.</ruleExpression>
+    <ruleStatus xml:lang="en">Descriptive project rule; requires application logic to evaluate.</ruleStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_SolutionTransfer">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Transferring before complete dissolution</rdfs:label>
+    <warningText xml:lang="en">Dissolve the solute completely before quantitative transfer.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Station_solution">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Workstation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Solution Preparation Station</rdfs:label>
+    <rdfs:comment xml:lang="en">Volumetric compounding zone for aqueous pharmaceutical solutions.</rdfs:comment>
+    <sourceId xml:lang="en">WS-02</sourceId>
+    <description xml:lang="en">Volumetric compounding zone for aqueous pharmaceutical solutions.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#MeasurementParameter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#estimatedDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#SafetyConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Parameter_DissolutionTemperature">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#MeasurementParameter"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Dissolution medium target temperature</rdfs:label>
+    <rdfs:comment xml:lang="en">Project simulation target.</rdfs:comment>
+    <numericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</numericValue>
+    <unit xml:lang="en">°C</unit>
+    <description xml:lang="en">Project simulation target.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Equipment_analytical-balance">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Equipment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Analytical Balance</rdfs:label>
+    <rdfs:comment xml:lang="en">High-precision 0.1 mg readability balance with glass draft shield.</rdfs:comment>
+    <sourceId xml:lang="en">analytical-balance</sourceId>
+    <description xml:lang="en">High-precision 0.1 mg readability balance with glass draft shield.</description>
+    <educationalNote xml:lang="en">Weighing active pharmaceutical ingredients accurately.</educationalNote>
+    <performedAtStation rdf:resource="https://pharmalab.example.org/ontology#Station_weighing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Material_purified-water">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#Material"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Purified Water</rdfs:label>
+    <rdfs:comment xml:lang="en">Aqueous phase component named in cream preparation.</rdfs:comment>
+    <sourceId xml:lang="en">purified-water</sourceId>
+    <description xml:lang="en">Aqueous phase component named in cream preparation.</description>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Mistake_CreamSequence">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#CommonMistake"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Heating before preparing both phases or combining before heating</rdfs:label>
+    <warningText xml:lang="en">Prepare both phases and bring them to the target temperature before combining.</warningText>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#ruleStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#ProcedureStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#LearningTopic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#relatedLearningTopic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#CommonMistake">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#acceptanceCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasLearningConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#PreparationExperiment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#CompoundingExperiment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#CompoundingExperiment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#Experiment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#stepUsesMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Levigation">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Levigation</rdfs:label>
+    <rdfs:comment xml:lang="en">Wetting powder with a non-solvent viscous liquid such as glycerin.</rdfs:comment>
+    <definition xml:lang="en">Wetting powder with a non-solvent viscous liquid such as glycerin.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Concept_Meniscus">
+    <rdf:type rdf:resource="https://pharmalab.example.org/ontology#LearningConcept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Meniscus</rdfs:label>
+    <rdfs:comment xml:lang="en">Curved liquid surface; project module says read the bottom of the curve at eye level.</rdfs:comment>
+    <definition xml:lang="en">Curved liquid surface; project module says read the bottom of the curve at eye level.</definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#Experiment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://pharmalab.example.org/ontology#LabEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#LabEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#category">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#performedAtStation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasProcedureStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#relatedToExperiment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#displayName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#numericValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#hasMeasurementParameter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#instruction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#stepOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#ruleExpression">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://pharmalab.example.org/ontology#unit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>
